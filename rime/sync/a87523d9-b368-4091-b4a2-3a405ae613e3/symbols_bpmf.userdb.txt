@@ -1,0 +1,6 @@
+# Rime user dictionary
+#@/db_name	symbols_bpmf
+#@/db_type	userdb
+#@/rime_version	1.14.0
+#@/tick	0
+#@/user_id	a87523d9-b368-4091-b4a2-3a405ae613e3

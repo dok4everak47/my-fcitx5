@@ -1,0 +1,111 @@
+# Rime user dictionary
+#@/db_name	bopomo_onion_double
+#@/db_type	userdb
+#@/rime_version	1.14.0
+#@/tick	219
+#@/user_id	a87523d9-b368-4091-b4a2-3a405ae613e3
+(de1) 	的	c=12 d=8.23975 t=219
+an1 zhuang1 	安裝	c=11 d=8.47005 t=219
+an1 zhuang1 wan2 	安裝完	c=1 d=0.913931 t=219
+bai3 du4 	百度	c=2 d=1.76072 t=219
+bai3 du4 wang3 pan2 	百度網盤	c=1 d=0.904837 t=219
+bao1 	包	c=3 d=2.76036 t=219
+bao4 cuo4 	報錯	c=6 d=4.70846 t=219
+bian1 ma3 	編碼	c=1 d=0.99005 t=219
+bian1 ma3 ge2 shi4 	編碼格式	c=1 d=0.923116 t=219
+bian1 yi4 	編譯	c=1 d=0.99005 t=219
+bing4 	並	c=1 d=0.946485 t=219
+bu4 xiang3 	不想	c=1 d=0.980199 t=219
+cang1 ku4 	倉庫	c=2 d=1.87203 t=219
+cha2 kan4 	查看	c=3 d=2.5602 t=219
+chang2 	長	c=0 d=0.0985112 t=219
+chang2 jie2 tu2 	長截圖	c=1 d=0.99005 t=219
+cheng2 gong1 	成功	c=1 d=1 t=219
+chuang4 jian4 	創建	c=2 d=1.90268 t=219
+cong2 	從	c=1 d=0.955997 t=219
+da3 bu4 kai1 	打不開	c=1 d=0.923116 t=219
+da3 kai1 	打開	c=1 d=0.955997 t=219
+dai4 li3 	代理	c=1 d=0.995012 t=219
+dan4 shi4 	但是	c=3 d=2.75279 t=219
+dui4 ying1 	對應	c=1 d=0.918512 t=219
+duo1 jiu3 	多久	c=2 d=1.89037 t=219
+fa1 xing2 ban3 	發行版	c=1 d=0.985112 t=219
+fan1 yi4 cheng2 	翻譯成	c=1 d=0.985112 t=219
+fang1 	方	c=2 d=1.82632 t=219
+fu4 yu2 	賦予	c=1 d=0.951229 t=219
+gan4 ma2 	幹嘛	c=1 d=0.995012 t=219
+ge2 shi4 	格式	c=5 d=4.22078 t=219
+geng4 duo1 	更多	c=1 d=1 t=219
+geng4 hao3 	更好	c=1 d=0.965605 t=219
+geng4 xin1 	更新	c=5 d=4.60573 t=219
+guan1 fang1 	官方	c=1 d=1 t=215
+gun3 dong4 	滾動	c=2 d=1.99501 t=219
+hai2 yao4 	還要	c=1 d=0.932394 t=219
+he2 	和	c=4 d=3.78376 t=219
+hei1 ping2 	黑屏	c=1 d=0.965605 t=219
+hou4 	後	c=1 d=0.918512 t=219
+huan3 cun2 	緩存	c=1 d=1 t=219
+jie2 tu2 	截圖	c=1 d=1.07871 t=219
+jie3 ma3 qi4 	解碼器	c=2 d=1.99005 t=219
+jing4 xiang4 	鏡像	c=2 d=1.9605 t=219
+ku4 	庫	c=2 d=1.77345 t=219
+lu4 jing4 	路徑	c=1 d=0.97531 t=219
+mao1 he2 lao3 shu3 	貓和老鼠	c=1 d=0.99005 t=219
+mei2 you3 	沒有	c=1 d=0.946485 t=219
+ming4 ling4 hang2 	命令行	c=1 d=0.985112 t=219
+mo4 ren4 	默認	c=1 d=0.99005 t=219
+na3 ge5 	哪個	c=1 d=0.960789 t=219
+nei4 rong2 	內容	c=1 d=0.980199 t=219
+pei4 zhi4 	配置	c=1 d=0.985112 t=219
+qi2 ta1 	其他	c=1 d=0.980199 t=219
+qi3 dong4 	啟動	c=1 d=0.995012 t=219
+qi3 yong4 	啟用	c=1 d=0.913931 t=219
+qing1 li3 	清理	c=1 d=0.995012 t=219
+qu1 bie2 	區別	c=1 d=1 t=219
+quan2 xian4 	權限	c=1 d=0.955997 t=219
+que4 ren4 	確認	c=1 d=0.97531 t=219
+ru2 he2 	如何	c=8 d=6.30306 t=219
+ruan3 jian4 	軟件	c=5 d=4.34349 t=219
+san1 fang1 	三方	c=1 d=0.960789 t=219
+shan1 chu2 	刪除	c=3 d=2.61303 t=219
+shang4 	上	c=2 d=1.79862 t=219
+she4 zhi4 	設置	c=4 d=3.42576 t=219
+shei2 de5 	誰的	c=1 d=0.985112 t=219
+shen2 me5 	什麼	c=6 d=5.26758 t=219
+shen2 me5 yong4 	什麼用	c=1 d=1 t=219
+shi3 yong4 	使用	c=1 d=0.968792 t=219
+shi4 	是	c=9 d=6.79306 t=219
+shi4 bu2 shi4 	是不是	c=1 d=0.946485 t=219
+shi4 fou3 	是否	c=1 d=0.980199 t=219
+tong2 yuan2 	同源	c=1 d=0.960789 t=219
+wang3 pan2 	網盤	c=2 d=1.76955 t=219
+wang3 ye4 	網頁	c=1 d=0.99005 t=219
+wei2 	為	c=3 d=2.66072 t=219
+wei4 shen2 me5 	為什麼	c=1 d=0.941765 t=219
+wen2 jian4 	文件	c=3 d=2.70378 t=219
+wo3 	我	c=1 d=1.06095 t=219
+wo3 shi3 yong4 	我使用	c=1 d=0.941765 t=219
+wo3 xiang3 	我想	c=1 d=0.937067 t=219
+wu2 fa3 	無法	c=1 d=0.980199 t=219
+xia4 zai3 	下載	c=4 d=3.36099 t=219
+xiang1 bi3 	相比	c=1 d=0.97531 t=219
+xuan3 ze2 	選擇	c=1 d=0.955997 t=219
+yao4 	要	c=1 d=0.985112 t=219
+ye4 mian4 	頁面	c=1 d=0.970446 t=219
+yi1 ban1 	一般	c=1 d=1 t=214
+yi1 ci4 	一次	c=2 d=1.90937 t=219
+yi3 	已	c=2 d=1.88391 t=219
+yi3 jing1 	已經	c=1 d=0.985112 t=219
+yi4 si1 	意思	c=1 d=0.965605 t=219
+yong4 hu4 	用戶	c=3 d=2.91221 t=219
+you1 shi4 	優勢	c=1 d=1 t=219
+you3 	有	c=2 d=1.97032 t=219
+you3 mei2 you3 	有沒有	c=2 d=1.86993 t=219
+yuan2 	源	c=4 d=3.51289 t=219
+yuan2 yin1 	原因	c=8 d=6.01782 t=219
+zai4 	在	c=4 d=3.51198 t=219
+zhe4 ge4 	這個	c=4 d=3.29154 t=219
+zhe4 ge4 ku4 	這個庫	c=2 d=1.85941 t=219
+zhe4 shi4 	這是	c=2 d=1.92644 t=219
+zhi3 ding4 	指定	c=2 d=1.89307 t=219
+zhong1 wen2 	中文	c=1 d=0.99005 t=219
